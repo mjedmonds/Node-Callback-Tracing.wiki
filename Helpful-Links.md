@@ -2,6 +2,7 @@
 * [http://www.nodebeginner.org](http://www.nodebeginner.org)
 * [Pluralsight NodeJS Tutorial](https://app.pluralsight.com/player?course=node-intro&author=paul-ofallon&name=node-intro-m1-intro&clip=0&mode=live)
 * [http://www.lynda.com/Node-js-tutorials/Node-js-Essential-Training/417077-2.html?org=ucla.edu](http://www.lynda.com/Node-js-tutorials/Node-js-Essential-Training/417077-2.html?org=ucla.edu)
+* [http://nodeschool.io/#workshoppers](http://nodeschool.io/#workshoppers)
 
 ##Understanding Node.js event loop
 
