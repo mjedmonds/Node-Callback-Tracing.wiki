@@ -1,6 +1,8 @@
 ##Node tutorials
 * [http://www.nodebeginner.org](http://www.nodebeginner.org)
 * [Pluralsight NodeJS Tutorial](https://app.pluralsight.com/player?course=node-intro&author=paul-ofallon&name=node-intro-m1-intro&clip=0&mode=live)
+* [http://www.lynda.com/Node-js-tutorials/Node-js-Essential-Training/417077-2.html?org=ucla.edu](http://www.lynda.com/Node-js-tutorials/Node-js-Essential-Training/417077-2.html?org=ucla.edu)
+
 ##Understanding Node.js event loop
 
 * [https://www.youtube.com/watch?v=X3C2peMLW34&spfreload=5](https://www.youtube.com/watch?v=X3C2peMLW34&spfreload=5)
