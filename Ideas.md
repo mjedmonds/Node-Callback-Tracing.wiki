@@ -8,4 +8,5 @@ Use simple monitor ([https://www.npmjs.com/package/simple-monitor](https://www.n
   * Database request took abnormal amount of time
   * Any exception
   * Enough accumulated errors to trigger an email to support staff
+  * Extend project to allow user to specify function names to search for and log
 
